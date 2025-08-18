@@ -31,7 +31,7 @@ jobs:
       run:
         working-directory: infra
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       # I'm very heavy on the use of OIDC for AWS authentication
       # My GitHub Account is already connected to my AWS Account through OIDC
