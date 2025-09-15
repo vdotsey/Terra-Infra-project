@@ -37,7 +37,7 @@ jobs:
       # My GitHub Account is already connected to my AWS Account through OIDC
       # So I'm just calling the OIDC role to assume in this step
       - name: Configure AWS Credentials
-        uses: aws-actions/configure-aws-credentials@v4
+        uses: aws-actions/configure-aws-credentials@v5
         with:
           aws-region: eu-north-1
           role-to-assume: arn:aws:iam::711387141889:role/transactly-github-actions-role
